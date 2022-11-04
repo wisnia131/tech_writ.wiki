@@ -9,7 +9,8 @@ Here is my documentation.
 
 | column1 | column2 | column3 |
 ---|---|---
-
+| cell1 | cell2 | cell3 |
+---|---|---
 ![This is an obrazek](https://github.com/wisnia131/tech_writ/blob/main/IMG_20221016_171828_741.jpg)
 
 <div align="left">
