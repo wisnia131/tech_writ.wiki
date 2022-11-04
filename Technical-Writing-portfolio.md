@@ -12,3 +12,9 @@ Here is my documentation.
 
 ![This is an obrazek](https://github.com/wisnia131/tech_writ/blob/main/IMG_20221016_171828_741.jpg)
 
+<div align="left">
+<a href="https://youtube.com/watch?v=ygJgQAYZVi0">
+<img src="https://img.youtube.com/vi/ygJgQAYZVi0/0.jpg"
+style="width:100%;">
+</a>
+</div>
